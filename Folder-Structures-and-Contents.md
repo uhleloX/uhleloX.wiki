@@ -26,7 +26,6 @@
 │   └── index.php
 ├── classes
 │   ├── exceptions
-│   │   ├── .DS_Store
 │   │   └── class-x-file-not-found.php
 │   ├── class-x-admin.php
 │   ├── class-x-current-view.php
@@ -191,7 +190,6 @@
 │   ├── uploads
 │   │   └── index.php
 │   └── index.php
-├── .DS_Store
 ├── .htaccess
 ├── LICENSE
 ├── README.md
