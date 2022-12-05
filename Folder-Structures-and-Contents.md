@@ -33,7 +33,6 @@
 | | |____index.php
 | | |____styles.css
 | |____js
-| | |____.DS_Store
 | | |____index.php
 | | |____admin-js.js
 | | |____datatables-simple.js
